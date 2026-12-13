@@ -7,8 +7,9 @@
   write.
 - Everything downloaded is pinned and checked: JieLi's toolchain by its SHA-256, the AC79 SDK by its commit, and
   Pillow by its hash (13.0.0: 12.3.0 has nine advisories, one critical).
-- Every action on Node 24 (GitHub is retiring Node 20): checkout v7.0.1, setup-python v7.0.0, upload-artifact
-  v7.0.1, download-artifact v8.0.1, attest-build-provenance v4.2.2. All pinned to commit SHAs.
+- Every action on Node 24 (GitHub is retiring Node 20), the newest runtime GitHub's runner offers actions: checkout
+  v7.0.1, setup-python v7.1.0, upload-artifact v7.0.2, download-artifact v8.0.2, attest-build-provenance v4.2.2. All
+  pinned to commit SHAs. (Node 26 isn't available to actions yet: actions/runner#4871.)
 - The release is made with `gh` (no third-party release action). It uploads to a release that already exists, and
   never replaces a file.
 - New input `zig`: Zig 0.17.0, pinned, for a WebAssembly build.
