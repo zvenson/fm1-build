@@ -1,6 +1,6 @@
 # Changelog
 
-## v2 (proposed)
+## v2 (2026-12-14)
 
 - Three jobs, each with only the permissions it needs. **build** is read-only, so your build and tests can't sign
   or write. **attest** signs exactly the packages in `SHA256SUMS`. **release** checks them again, and only it can

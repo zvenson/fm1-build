@@ -42,7 +42,7 @@ on:
     tags: ['v*']
 jobs:
   build:
-    uses: zvenson/fm1-build/.github/workflows/build.yml@v1
+    uses: zvenson/fm1-build/.github/workflows/build.yml@v2
     permissions:
       contents: write
       id-token: write
